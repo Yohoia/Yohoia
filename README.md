@@ -71,7 +71,7 @@
 这个区块由本仓库的 GitHub Actions 定时更新，只展示公开的 issue、PR、release 和评论动态。
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [sherpa-onnx 2.0.1 语音识别库](https://github.com/Yohoia/yoho-music/releases/tag/sherpa-onnx-2.0.1) in [Yohoia/yoho-music](https://github.com/Yohoia/yoho-music)
+1. 🚀 Published release [Yoho Music Plugins v1](https://github.com/Yohoia/yoho-music-plugin/releases/tag/plugins-v1) in [Yohoia/yoho-music-plugin](https://github.com/Yohoia/yoho-music-plugin)
 <!--END_SECTION:activity-->
 
 [![Update GitHub activity](https://github.com/Yohoia/Yohoia/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Yohoia/Yohoia/actions/workflows/update-readme.yml)
