@@ -71,7 +71,7 @@
 这个区块由本仓库的 GitHub Actions 定时更新，只展示公开的 issue、PR、release 和评论动态。
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [SayRel 0.1.1](https://github.com/Yohoia/SayRel/releases/tag/v0.1.1) in [Yohoia/SayRel](https://github.com/Yohoia/SayRel)
+1. 🚀 Published release [SayRel 0.1.2](https://github.com/Yohoia/SayRel/releases/tag/v0.1.2) in [Yohoia/SayRel](https://github.com/Yohoia/SayRel)
 <!--END_SECTION:activity-->
 
 [![Update GitHub activity](https://github.com/Yohoia/Yohoia/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Yohoia/Yohoia/actions/workflows/update-readme.yml)
